@@ -1,0 +1,236 @@
+{
+ "lang": "pl",
+ "music": false,
+ "tail": 1.0,
+ "title": "Black Friday – oni wydają, ty zarabiasz",
+ "footnote": "* PRZYKŁAD: 140 ZŁ ZYSKU × 3 DZIENNIE × 30 DNI",
+ "scenes": [
+  {
+   "say": "Black Friday. Wszyscy kupują.",
+   "title": [
+    [
+     "WSZYSCY",
+     "w"
+    ],
+    [
+     "KUPUJĄ.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "crowd",
+    "n": 15,
+    "money": true,
+    "sign": "−",
+    "amounts": [
+     89,
+     149,
+     59,
+     249,
+     120,
+     75,
+     199
+    ]
+   },
+   "fx": "hit",
+   "pill": "BLACK FRIDAY"
+  },
+  {
+   "say": "Koszyki pełne. Konta puste.",
+   "title": [
+    [
+     "KOSZYKI PEŁNE.",
+     "w"
+    ],
+    [
+     "KONTA PUSTE.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "receipt",
+    "title": "PARAGON",
+    "rows": [
+     [
+      "kurtka",
+      "249 zł"
+     ],
+     [
+      "buty",
+      "399 zł"
+     ],
+     [
+      "perfumy",
+      "189 zł"
+     ]
+    ],
+    "total": "837 zł"
+   }
+  },
+  {
+   "say": "A ty? Znowu tylko wydajesz?",
+   "title": [
+    [
+     "A TY?",
+     "w"
+    ],
+    [
+     "ZNOWU WYDAJESZ?",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "transfer",
+    "amounts": [
+     "−249 zł",
+     "−399 zł",
+     "−189 zł"
+    ],
+    "label": "Płatność kartą"
+   }
+  },
+  {
+   "say": "Kurwa, odwróć to.",
+   "title": [
+    [
+     "K*RWA,",
+     "r"
+    ],
+    [
+     "ODWRÓĆ TO.",
+     "w"
+    ]
+   ],
+   "visual": {
+    "type": "spot",
+    "purple": true
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Niech to oni kupują od ciebie.",
+   "title": [
+    [
+     "NIECH KUPUJĄ",
+     "w"
+    ],
+    [
+     "OD CIEBIE.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "notif",
+    "n": 4,
+    "title": "Sprzedane!",
+    "body": "Kurtka zimowa · 180 zł"
+   }
+  },
+  {
+   "say": "Kurtka kupiona za czterdzieści złotych... sprzedana za sto osiemdziesiąt.",
+   "title": [
+    [
+     "JEDNA",
+     "w"
+    ],
+    [
+     "KURTKA",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "flip",
+    "item": "jacket",
+    "buy": 40,
+    "sell": 180,
+    "profit": true,
+    "profitLabel": "zysku"
+   }
+  },
+  {
+   "say": "Trzy takie dziennie.",
+   "title": [
+    [
+     "TRZY",
+     "w"
+    ],
+    [
+     "DZIENNIE.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "items",
+    "n": 3,
+    "item": "jacket",
+    "tag": "+140 zł"
+   }
+  },
+  {
+   "say": "To czterysta dwadzieścia złotych. Każdego dnia.",
+   "title": [
+    [
+     "KAŻDEGO",
+     "w"
+    ],
+    [
+     "DNIA.",
+     "p"
+    ]
+   ],
+   "number": {
+    "value": 420,
+    "from": 0,
+    "suffix": " zł",
+    "spotlight": true,
+    "pill": "NA RĘKĘ"
+   },
+   "footnote": true
+  },
+  {
+   "say": "Miesiąc? Ponad dwanaście tysięcy.",
+   "title": [
+    [
+     "JEDEN",
+     "w"
+    ],
+    [
+     "MIESIĄC?",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "calendar",
+    "label": "dzień",
+    "from": 1,
+    "to": 30
+   },
+   "number": {
+    "value": 12600,
+    "from": 0,
+    "suffix": " zł",
+    "y": 1450,
+    "size": 150
+   },
+   "footnote": true
+  },
+  {
+   "say": "Oni wydają. Ty zarabiasz.",
+   "title": [
+    [
+     "ONI WYDAJĄ.",
+     "w"
+    ],
+    [
+     "TY ZARABIASZ.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "step"
+   },
+   "final": true,
+   "fx": "hit"
+  }
+ ]
+}

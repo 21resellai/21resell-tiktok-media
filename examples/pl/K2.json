@@ -1,0 +1,213 @@
+{
+ "lang": "pl",
+ "music": false,
+ "tail": 1.0,
+ "theme": "winter",
+ "title": "Od nowego roku",
+ "footnote": "* PRZYKŁAD: 90 ZŁ ZYSKU × 365 DNI",
+ "scenes": [
+  {
+   "say": "Kurwa, znowu to samo.",
+   "title": [
+    [
+     "K*RWA,",
+     "r"
+    ],
+    [
+     "ZNOWU TO SAMO.",
+     "w"
+    ]
+   ],
+   "visual": {
+    "type": "spot",
+    "pose": "phone",
+    "grey": true
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Za miesiąc powiesz: od nowego roku zaczynam.",
+   "title": [
+    [
+     "OD NOWEGO ROKU",
+     "w"
+    ],
+    [
+     "ZACZYNAM.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "cards",
+    "items": [
+     "od nowego roku zaczynam"
+    ]
+   }
+  },
+  {
+   "say": "Mówiłeś to rok temu. I dwa lata temu.",
+   "title": [
+    [
+     "MÓWIŁEŚ TO",
+     "w"
+    ],
+    [
+     "ROK TEMU.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "cards",
+    "items": [
+     "od nowego roku zaczynam",
+     "od poniedziałku",
+     "od jutra"
+    ]
+   }
+  },
+  {
+   "say": "Wiesz, co się zmieniło?",
+   "title": [
+    [
+     "CO SIĘ",
+     "w"
+    ],
+    [
+     "ZMIENIŁO?",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "clock",
+    "spin": 1.6
+   }
+  },
+  {
+   "say": "Nic.",
+   "title": [
+    [
+     "NIC.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "pause"
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "A gdybyś zaczął wtedy?",
+   "title": [
+    [
+     "A GDYBYŚ",
+     "w"
+    ],
+    [
+     "ZACZĄŁ WTEDY?",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "stairs",
+    "ghost": true
+   }
+  },
+  {
+   "say": "Jedna bluza. Kupiona za trzydzieści złotych, sprzedana za sto dwadzieścia.",
+   "title": [
+    [
+     "JEDNA",
+     "w"
+    ],
+    [
+     "BLUZA",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "flip",
+    "item": "jumper",
+    "buy": 30,
+    "sell": 120,
+    "profit": true,
+    "profitLabel": "zysku"
+   }
+  },
+  {
+   "say": "Dziewięćdziesiąt złotych na rękę. Raz dziennie.",
+   "title": [
+    [
+     "RAZ",
+     "w"
+    ],
+    [
+     "DZIENNIE.",
+     "p"
+    ]
+   ],
+   "number": {
+    "value": 90,
+    "from": 0,
+    "suffix": " zł",
+    "spotlight": true,
+    "pill": "NA RĘKĘ"
+   }
+  },
+  {
+   "say": "Przez rok to ponad trzydzieści dwa tysiące.",
+   "title": [
+    [
+     "PRZEZ",
+     "w"
+    ],
+    [
+     "ROK.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "wheel",
+    "months": [
+     "STY",
+     "LUT",
+     "MAR",
+     "KWI",
+     "MAJ",
+     "CZE",
+     "LIP",
+     "SIE",
+     "WRZ",
+     "PAŹ",
+     "LIS",
+     "GRU"
+    ]
+   },
+   "number": {
+    "value": 32850,
+    "from": 0,
+    "suffix": " zł",
+    "y": 1620,
+    "size": 130
+   },
+   "footnote": true
+  },
+  {
+   "say": "Nie od nowego roku. Od dziś.",
+   "title": [
+    [
+     "NIE OD STYCZNIA.",
+     "w"
+    ],
+    [
+     "OD DZIŚ.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "step"
+   },
+   "final": true,
+   "fx": "hit"
+  }
+ ]
+}

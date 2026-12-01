@@ -1,0 +1,198 @@
+{
+ "lang": "pl",
+ "music": false,
+ "tail": 1.0,
+ "title": "Milion za walenie?",
+ "footnote": "* PRZYKŁAD: 90 ZŁ ZYSKU × 3 DZIENNIE × 30 DNI",
+ "scenes": [
+  {
+   "say": "Milion złotych za walenie konia?",
+   "title": [
+    [
+     "ZA WALENIE",
+     "w"
+    ],
+    [
+     "KONIA?",
+     "p"
+    ]
+   ],
+   "number": {
+    "value": 1000000,
+    "suffix": " zł?",
+    "size": 124,
+    "spotlight": true
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "No chyba nie.",
+   "title": [
+    [
+     "NO CHYBA",
+     "w"
+    ],
+    [
+     "NIE.",
+     "p"
+    ]
+   ],
+   "number": {
+    "value": 1000000,
+    "suffix": " zł",
+    "size": 124,
+    "color": "w",
+    "strike": true
+   }
+  },
+  {
+   "say": "Nikt ci, kurwa, za to nie zapłaci. Ani złotówki.",
+   "title": [
+    [
+     "NIKT CI ZA TO",
+     "w"
+    ],
+    [
+     "NIE ZAPŁACI.",
+     "p"
+    ]
+   ],
+   "number": {
+    "value": 0,
+    "suffix": " zł",
+    "size": 240,
+    "color": "w"
+   }
+  },
+  {
+   "say": "A za to?",
+   "title": [
+    [
+     "A ZA",
+     "w"
+    ],
+    [
+     "TO?",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "item",
+    "item": "jumper"
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Bluza od dostawcy za trzydzieści złotych. Na Vinted schodzi za sto dwadzieścia.",
+   "title": [
+    [
+     "ZA TO",
+     "w"
+    ],
+    [
+     "ZAPŁACĄ.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "flip",
+    "item": "jumper",
+    "buy": 30,
+    "sell": 120,
+    "profit": true,
+    "profitLabel": "zysku"
+   }
+  },
+  {
+   "say": "Bez wychodzenia z domu.",
+   "title": [
+    [
+     "BEZ WYCHODZENIA",
+     "w"
+    ],
+    [
+     "Z DOMU.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "notif",
+    "n": 1,
+    "title": "Sprzedane!",
+    "body": "Bluza vintage · 120 zł"
+   }
+  },
+  {
+   "say": "Trzy dziennie. Dwieście siedemdziesiąt złotych.",
+   "title": [
+    [
+     "TRZY",
+     "w"
+    ],
+    [
+     "DZIENNIE.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "items",
+    "n": 3,
+    "item": "jumper",
+    "tag": "+90 zł"
+   },
+   "number": {
+    "value": 270,
+    "from": 0,
+    "suffix": " zł",
+    "y": 1450,
+    "size": 130
+   }
+  },
+  {
+   "say": "Miesiąc? Ponad osiem tysięcy.",
+   "title": [
+    [
+     "JEDEN",
+     "w"
+    ],
+    [
+     "MIESIĄC?",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "calendar",
+    "label": "dzień",
+    "from": 1,
+    "to": 30
+   },
+   "number": {
+    "value": 8100,
+    "from": 0,
+    "suffix": " zł",
+    "y": 1450,
+    "size": 150
+   },
+   "footnote": true
+  },
+  {
+   "say": "Do miliona daleko. Ale bliżej niż z ręką w gaciach.",
+   "title": [
+    [
+     "BLIŻEJ NIŻ",
+     "w"
+    ],
+    [
+     "Z RĘKĄ W GACIACH.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "step"
+   },
+   "final": true,
+   "fx": "hit",
+   "pill": "DO MILIONA DALEKO"
+  }
+ ]
+}

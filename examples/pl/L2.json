@@ -1,0 +1,185 @@
+{
+ "lang": "pl",
+ "music": false,
+ "tail": 1.0,
+ "bg": "light",
+ "title": "Pierwsza sprzedaż",
+ "footnote": "* PRZYKŁAD: 85 ZŁ ZYSKU × 10 SZTUK",
+ "scenes": [
+  {
+   "say": "Telefon wibruje.",
+   "title": [
+    [
+     "TELEFON",
+     "w"
+    ],
+    [
+     "WIBRUJE.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "notif",
+    "n": 1,
+    "title": "Sprzedane!",
+    "body": "Bluza vintage · 120 zł"
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Na ekranie: sprzedane.",
+   "title": [
+    [
+     "NA EKRANIE:",
+     "w"
+    ],
+    [
+     "SPRZEDANE.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "item",
+    "item": "jumper",
+    "price": 120,
+    "purple": true
+   }
+  },
+  {
+   "say": "Znasz to uczucie?",
+   "title": [
+    [
+     "ZNASZ TO",
+     "w"
+    ],
+    [
+     "UCZUCIE?",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "spot",
+    "grey": true
+   }
+  },
+  {
+   "say": "Nie? Bo nawet nie spróbowałeś.",
+   "title": [
+    [
+     "BO NIE",
+     "w"
+    ],
+    [
+     "SPRÓBOWAŁEŚ.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "cards",
+    "items": [
+     "nie mam czasu",
+     "nie umiem",
+     "a jak nie wyjdzie?"
+    ],
+    "cross": true
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Pierwsza sprzedaż zmienia wszystko.",
+   "title": [
+    [
+     "PIERWSZA SPRZEDAŻ",
+     "w"
+    ],
+    [
+     "ZMIENIA WSZYSTKO.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "stairs"
+   }
+  },
+  {
+   "say": "Bluza za trzydzieści pięć złotych. Sprzedana za sto dwadzieścia.",
+   "title": [
+    [
+     "JEDNA",
+     "w"
+    ],
+    [
+     "BLUZA",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "flip",
+    "item": "jumper",
+    "buy": 35,
+    "sell": 120,
+    "profit": true,
+    "profitLabel": "zysku"
+   }
+  },
+  {
+   "say": "Potem druga. Potem dziesiąta.",
+   "title": [
+    [
+     "POTEM",
+     "w"
+    ],
+    [
+     "DZIESIĄTA.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "notif",
+    "n": 9,
+    "title": "Sprzedane!",
+    "body": "Bluza vintage · 120 zł"
+   }
+  },
+  {
+   "say": "Dziesięć takich w tygodniu to osiemset pięćdziesiąt złotych.",
+   "title": [
+    [
+     "W JEDEN",
+     "w"
+    ],
+    [
+     "TYDZIEŃ.",
+     "p"
+    ]
+   ],
+   "number": {
+    "value": 850,
+    "from": 0,
+    "suffix": " zł",
+    "spotlight": true,
+    "pill": "10 SPRZEDANYCH"
+   },
+   "footnote": true
+  },
+  {
+   "say": "Pierwsza jest najtrudniejsza. Zrób ją.",
+   "title": [
+    [
+     "ZRÓB",
+     "w"
+    ],
+    [
+     "PIERWSZĄ.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "step"
+   },
+   "final": true,
+   "fx": "hit",
+   "pill": "NAJTRUDNIEJSZA"
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "lang": "pl",
+ "music": false,
+ "tail": 1.0,
+ "bg": "light",
+ "title": "Szafa",
+ "footnote": "* PRZYKŁAD: 20 RZECZY × 40 ZŁ",
+ "scenes": [
+  {
+   "say": "Otwórz szafę.",
+   "title": [
+    [
+     "OTWÓRZ",
+     "w"
+    ],
+    [
+     "SZAFĘ.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "wardrobe"
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Ile tam wisi rzeczy, których nie nosisz od roku?",
+   "title": [
+    [
+     "NIE NOSISZ",
+     "w"
+    ],
+    [
+     "OD ROKU?",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "wardrobe",
+    "items": [
+     "jumper",
+     "jacket",
+     "tee"
+    ]
+   }
+  },
+  {
+   "say": "Dziesięć? Dwadzieścia?",
+   "title": [
+    [
+     "DZIESIĘĆ?",
+     "w"
+    ],
+    [
+     "DWADZIEŚCIA?",
+     "p"
+    ]
+   ],
+   "number": {
+    "value": 20,
+    "from": 0,
+    "prefix": "",
+    "suffix": " rzeczy",
+    "color": "w"
+   }
+  },
+  {
+   "say": "To nie są ubrania. To gotówka.",
+   "title": [
+    [
+     "TO NIE UBRANIA.",
+     "w"
+    ],
+    [
+     "TO GOTÓWKA.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "transfer",
+    "amounts": [
+     "+45 zł",
+     "+60 zł",
+     "+35 zł"
+    ],
+    "label": "Przelew przychodzący"
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Dwadzieścia rzeczy po czterdzieści złotych to osiemset złotych na start.",
+   "title": [
+    [
+     "TWÓJ",
+     "w"
+    ],
+    [
+     "KAPITAŁ.",
+     "p"
+    ]
+   ],
+   "number": {
+    "value": 800,
+    "from": 0,
+    "suffix": " zł",
+    "spotlight": true,
+    "pill": "NA START"
+   },
+   "footnote": true
+  },
+  {
+   "say": "Za to kupujesz pierwszą paczkę od dostawcy.",
+   "title": [
+    [
+     "PIERWSZA",
+     "w"
+    ],
+    [
+     "PACZKA.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "parcels",
+    "n": 6
+   }
+  },
+  {
+   "say": "Sprzedajesz. Kupujesz więcej.",
+   "title": [
+    [
+     "SPRZEDAJESZ.",
+     "w"
+    ],
+    [
+     "KUPUJESZ WIĘCEJ.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "notif",
+    "n": 5,
+    "title": "Sprzedane!",
+    "body": "Bluza vintage · 120 zł"
+   }
+  },
+  {
+   "say": "I tak w kółko.",
+   "title": [
+    [
+     "I TAK",
+     "w"
+    ],
+    [
+     "W KÓŁKO.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "wheel",
+    "months": [
+     "STY",
+     "LUT",
+     "MAR",
+     "KWI",
+     "MAJ",
+     "CZE",
+     "LIP",
+     "SIE",
+     "WRZ",
+     "PAŹ",
+     "LIS",
+     "GRU"
+    ]
+   }
+  },
+  {
+   "say": "Zacznij od własnej szafy.",
+   "title": [
+    [
+     "ZACZNIJ",
+     "w"
+    ],
+    [
+     "OD SZAFY.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "step"
+   },
+   "final": true,
+   "fx": "hit"
+  }
+ ]
+}

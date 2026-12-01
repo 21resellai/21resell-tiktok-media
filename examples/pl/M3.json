@@ -1,0 +1,183 @@
+{
+ "lang": "pl",
+ "music": false,
+ "tail": 1.0,
+ "title": "Policz to",
+ "footnote": "* PRZYKŁAD: 1460 OGŁOSZEŃ, CO 5. SPRZEDANE, 60 ZŁ ZYSKU",
+ "scenes": [
+  {
+   "say": "Kurwa, policz to sobie.",
+   "title": [
+    [
+     "K*RWA,",
+     "r"
+    ],
+    [
+     "POLICZ TO.",
+     "w"
+    ]
+   ],
+   "visual": {
+    "type": "clock",
+    "spin": 1.2
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Dwadzieścia minut dziennie na walenie konia.",
+   "title": [
+    [
+     "20 MINUT",
+     "w"
+    ],
+    [
+     "DZIENNIE.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "clock",
+    "fill": 0.333
+   }
+  },
+  {
+   "say": "Razy trzysta sześćdziesiąt pięć dni.",
+   "title": [
+    [
+     "× 365",
+     "w"
+    ],
+    [
+     "DNI.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "dots",
+    "n": 365,
+    "unit": "dni"
+   }
+  },
+  {
+   "say": "To ponad sto dwadzieścia godzin w roku.",
+   "title": [
+    [
+     "W JEDEN",
+     "w"
+    ],
+    [
+     "ROK.",
+     "p"
+    ]
+   ],
+   "number": {
+    "value": 121,
+    "from": 0,
+    "prefix": "",
+    "suffix": " godzin",
+    "spotlight": true,
+    "size": 140
+   }
+  },
+  {
+   "say": "Jedno ogłoszenie na Vinted to pięć minut.",
+   "title": [
+    [
+     "1 OGŁOSZENIE",
+     "w"
+    ],
+    [
+     "= 5 MINUT.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "notif",
+    "n": 1,
+    "title": "Dodano ogłoszenie",
+    "body": "Bluza vintage · 120 zł"
+   }
+  },
+  {
+   "say": "Sto dwadzieścia godzin to prawie półtora tysiąca ogłoszeń.",
+   "title": [
+    [
+     "ZAMIAST TEGO",
+     "w"
+    ],
+    [
+     "OGŁOSZENIA.",
+     "p"
+    ]
+   ],
+   "number": {
+    "value": 1460,
+    "from": 0,
+    "prefix": "",
+    "suffix": " ogłoszeń",
+    "spotlight": true,
+    "size": 108
+   }
+  },
+  {
+   "say": "Nawet jeśli sprzedasz co piąte, po sześćdziesiąt złotych zysku...",
+   "title": [
+    [
+     "CO PIĄTE",
+     "w"
+    ],
+    [
+     "SPRZEDANE.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "flip",
+    "item": "jumper",
+    "buy": 30,
+    "sell": 90,
+    "profit": true,
+    "profitLabel": "zysku"
+   }
+  },
+  {
+   "say": "To ponad siedemnaście tysięcy złotych.",
+   "title": [
+    [
+     "ROCZNIE",
+     "w"
+    ],
+    [
+     "NA PLUSIE.",
+     "p"
+    ]
+   ],
+   "number": {
+    "value": 17520,
+    "from": 0,
+    "suffix": " zł",
+    "spotlight": true,
+    "size": 150
+   },
+   "footnote": true
+  },
+  {
+   "say": "Ta sama ręka. Inna robota.",
+   "title": [
+    [
+     "TA SAMA RĘKA.",
+     "w"
+    ],
+    [
+     "INNA ROBOTA.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "step"
+   },
+   "final": true,
+   "fx": "hit"
+  }
+ ]
+}

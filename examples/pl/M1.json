@@ -1,0 +1,173 @@
+{
+ "lang": "pl",
+ "music": false,
+ "tail": 1.0,
+ "title": "Znowu?",
+ "scenes": [
+  {
+   "say": "Kurwa, znowu walisz konia?",
+   "title": [
+    [
+     "K*RWA,",
+     "r"
+    ],
+    [
+     "ZNOWU?",
+     "w"
+    ]
+   ],
+   "visual": {
+    "type": "spot",
+    "pose": "phone",
+    "grey": true
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Trzecia w nocy. Telefon w ręce.",
+   "title": [
+    [
+     "TRZECIA",
+     "w"
+    ],
+    [
+     "W NOCY.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "clock",
+    "spin": 0.5
+   }
+  },
+  {
+   "say": "I co z tego masz?",
+   "title": [
+    [
+     "I CO Z TEGO",
+     "w"
+    ],
+    [
+     "MASZ?",
+     "p"
+    ]
+   ],
+   "number": {
+    "value": 0,
+    "suffix": " zł",
+    "size": 240,
+    "color": "w"
+   }
+  },
+  {
+   "say": "Pięć minut przyjemności. Godzinę gapienia się w sufit.",
+   "title": [
+    [
+     "GODZINA",
+     "w"
+    ],
+    [
+     "W SUFIT.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "couch"
+   }
+  },
+  {
+   "say": "A w tym czasie ktoś wystawił dziesięć ciuchów na Vinted.",
+   "title": [
+    [
+     "KTOŚ WYSTAWIŁ",
+     "w"
+    ],
+    [
+     "10 CIUCHÓW.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "notif",
+    "n": 10,
+    "title": "Dodano ogłoszenie",
+    "body": "Bluza vintage · 120 zł"
+   }
+  },
+  {
+   "say": "Rano on ma przelew. Ty masz wyrzuty sumienia.",
+   "title": [
+    [
+     "ON MA PRZELEW.",
+     "w"
+    ],
+    [
+     "TY WYRZUTY.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "split",
+    "left": "0 zł",
+    "right": "+350 zł",
+    "leftLabel": "TY",
+    "rightLabel": "ON"
+   }
+  },
+  {
+   "say": "Ta sama noc. Ten sam telefon. Inny wybór.",
+   "title": [
+    [
+     "TA SAMA NOC.",
+     "w"
+    ],
+    [
+     "INNY WYBÓR.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "fork"
+   }
+  },
+  {
+   "say": "Bluza za trzydzieści złotych. Sprzedana za sto dwadzieścia.",
+   "title": [
+    [
+     "JEDNA",
+     "w"
+    ],
+    [
+     "BLUZA",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "flip",
+    "item": "jumper",
+    "buy": 30,
+    "sell": 120,
+    "profit": true,
+    "profitLabel": "zysku"
+   }
+  },
+  {
+   "say": "Odłóż to. Zacznij zarabiać.",
+   "title": [
+    [
+     "ODŁÓŻ TO.",
+     "w"
+    ],
+    [
+     "ZACZNIJ ZARABIAĆ.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "step"
+   },
+   "final": true,
+   "fx": "hit"
+  }
+ ]
+}

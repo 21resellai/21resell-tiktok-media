@@ -1,0 +1,176 @@
+{
+ "lang": "pl",
+ "music": false,
+ "tail": 1.0,
+ "title": "Wiadomość od ciebie",
+ "scenes": [
+  {
+   "say": "Masz wiadomość. Od siebie. Za rok.",
+   "title": [
+    [
+     "WIADOMOŚĆ",
+     "w"
+    ],
+    [
+     "OD CIEBIE.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "notif",
+    "n": 1,
+    "title": "Ty · za rok",
+    "body": "Dzięki, że wtedy zacząłeś."
+   },
+   "fx": "hit",
+   "pill": "ZA ROK"
+  },
+  {
+   "say": "Dzięki, że wtedy nie odpuściłeś.",
+   "title": [
+    [
+     "DZIĘKI, ŻE",
+     "w"
+    ],
+    [
+     "NIE ODPUŚCIŁEŚ.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "spot",
+    "purple": true
+   }
+  },
+  {
+   "say": "Pamiętasz pierwszą paczkę? Bałeś się, że nic nie sprzedasz.",
+   "title": [
+    [
+     "PIERWSZA",
+     "w"
+    ],
+    [
+     "PACZKA.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "parcels",
+    "n": 1
+   }
+  },
+  {
+   "say": "Sprzedałeś wszystko w tydzień.",
+   "title": [
+    [
+     "WSZYSTKO",
+     "w"
+    ],
+    [
+     "W TYDZIEŃ.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "notif",
+    "n": 8,
+    "title": "Sprzedane!",
+    "body": "Kurtka vintage · 140 zł"
+   }
+  },
+  {
+   "say": "Potem druga paczka. Trzecia. Dziesiąta.",
+   "title": [
+    [
+     "POTEM",
+     "w"
+    ],
+    [
+     "DZIESIĄTA.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "parcels",
+    "n": 6
+   }
+  },
+  {
+   "say": "Dziś masz swoich klientów. I czas dla siebie.",
+   "title": [
+    [
+     "SWOI",
+     "w"
+    ],
+    [
+     "KLIENCI.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "crowd",
+    "n": 10,
+    "money": true,
+    "amounts": [
+     120,
+     95,
+     140,
+     80,
+     160
+    ]
+   }
+  },
+  {
+   "say": "Ale wszystko zaczęło się od jednej decyzji.",
+   "title": [
+    [
+     "JEDNA",
+     "w"
+    ],
+    [
+     "DECYZJA.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "glyph",
+    "text": "1"
+   }
+  },
+  {
+   "say": "Tej, którą podejmujesz teraz.",
+   "title": [
+    [
+     "PODEJMUJESZ JĄ",
+     "w"
+    ],
+    [
+     "TERAZ.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "hourglass"
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Nie zawiedź siebie.",
+   "title": [
+    [
+     "NIE ZAWIEDŹ",
+     "w"
+    ],
+    [
+     "SIEBIE.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "step"
+   },
+   "final": true,
+   "fx": "hit"
+  }
+ ]
+}

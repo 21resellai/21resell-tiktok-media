@@ -1,0 +1,200 @@
+{
+ "lang": "pl",
+ "music": false,
+ "tail": 1.0,
+ "bg": "light",
+ "title": "Nie potrzebujesz fortuny",
+ "footnote": "* PRZYKŁAD: ZAKUP 40 ZŁ, SPRZEDAŻ 120 ZŁ, CAŁOŚĆ REINWESTOWANA",
+ "scenes": [
+  {
+   "say": "Myślisz, że na start potrzebujesz fortuny?",
+   "title": [
+    [
+     "POTRZEBUJESZ",
+     "w"
+    ],
+    [
+     "FORTUNY?",
+     "p"
+    ]
+   ],
+   "number": {
+    "value": 10000,
+    "from": 0,
+    "suffix": " zł",
+    "color": "w",
+    "strike": true
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Nie. Wystarczy dwieście złotych.",
+   "title": [
+    [
+     "WYSTARCZY",
+     "w"
+    ],
+    [
+     "200 ZŁ.",
+     "p"
+    ]
+   ],
+   "number": {
+    "value": 200,
+    "from": 0,
+    "suffix": " zł",
+    "spotlight": true
+   }
+  },
+  {
+   "say": "Za dwieście złotych kupujesz pięć bluz od dostawcy.",
+   "title": [
+    [
+     "PIĘĆ",
+     "w"
+    ],
+    [
+     "BLUZ.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "items",
+    "n": 5,
+    "item": "jumper",
+    "tag": "40 zł"
+   }
+  },
+  {
+   "say": "Każda schodzi za sto dwadzieścia.",
+   "title": [
+    [
+     "KAŻDA ZA",
+     "w"
+    ],
+    [
+     "120 ZŁ.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "flip",
+    "item": "jumper",
+    "buy": 40,
+    "sell": 120
+   }
+  },
+  {
+   "say": "Z dwustu robi się sześćset.",
+   "title": [
+    [
+     "Z 200 ZŁ",
+     "w"
+    ],
+    [
+     "ROBI SIĘ 600.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "split",
+    "left": "200 zł",
+    "right": "600 zł",
+    "leftLabel": "start",
+    "rightLabel": "po sprzedaży"
+   }
+  },
+  {
+   "say": "Za sześćset kupujesz piętnaście. Sprzedajesz za tysiąc osiemset.",
+   "title": [
+    [
+     "DRUGA",
+     "w"
+    ],
+    [
+     "RUNDA.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "bars",
+    "labels": [
+     "RUNDA 1",
+     "RUNDA 2",
+     "RUNDA 3"
+    ],
+    "values": [
+     0.11,
+     0.33,
+     0
+    ],
+    "highlight": [
+     1
+    ]
+   },
+   "number": {
+    "value": 1800,
+    "from": 600,
+    "suffix": " zł",
+    "y": 1650,
+    "size": 120
+   }
+  },
+  {
+   "say": "Trzecia runda? Pięć tysięcy czterysta.",
+   "title": [
+    [
+     "TRZECIA",
+     "w"
+    ],
+    [
+     "RUNDA?",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "bars",
+    "labels": [
+     "RUNDA 1",
+     "RUNDA 2",
+     "RUNDA 3"
+    ],
+    "values": [
+     0.11,
+     0.33,
+     1
+    ],
+    "highlight": [
+     2
+    ]
+   },
+   "number": {
+    "value": 5400,
+    "from": 1800,
+    "suffix": " zł",
+    "y": 1650,
+    "size": 120
+   },
+   "footnote": true
+  },
+  {
+   "say": "Nie potrzebujesz fortuny. Potrzebujesz startu.",
+   "title": [
+    [
+     "POTRZEBUJESZ",
+     "w"
+    ],
+    [
+     "STARTU.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "step"
+   },
+   "final": true,
+   "fx": "hit",
+   "pill": "NIE FORTUNY"
+  }
+ ]
+}

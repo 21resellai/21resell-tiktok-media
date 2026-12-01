@@ -1,0 +1,280 @@
+{
+ "lang": "pl",
+ "music": false,
+ "tail": 1.0,
+ "theme": "winter",
+ "title": "Prezenty",
+ "footnote": "* PRZYKŁAD: 85 ZŁ ZYSKU × 5 DZIENNIE × 31 DNI",
+ "scenes": [
+  {
+   "say": "Ile wydasz w tym roku na prezenty?",
+   "title": [
+    [
+     "ILE WYDASZ",
+     "w"
+    ],
+    [
+     "NA PREZENTY?",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "icons",
+    "list": [
+     "gift",
+     "bag",
+     "gift"
+    ]
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Tysiąc? Dwa?",
+   "title": [
+    [
+     "TYSIĄC?",
+     "w"
+    ],
+    [
+     "DWA?",
+     "p"
+    ]
+   ],
+   "number": {
+    "value": 2000,
+    "from": 0,
+    "suffix": " zł",
+    "sign": "−",
+    "color": "w"
+   }
+  },
+  {
+   "say": "A ile na nich zarobisz?",
+   "title": [
+    [
+     "A ILE",
+     "w"
+    ],
+    [
+     "ZAROBISZ?",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "spot",
+    "grey": true
+   }
+  },
+  {
+   "say": "Zero.",
+   "title": [
+    [
+     "ZERO.",
+     "p"
+    ]
+   ],
+   "number": {
+    "value": 0,
+    "suffix": " zł",
+    "size": 260,
+    "color": "w"
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Bo sprzedaje je ktoś inny.",
+   "title": [
+    [
+     "SPRZEDAJE",
+     "w"
+    ],
+    [
+     "KTOŚ INNY.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "crowd",
+    "n": 10,
+    "money": true,
+    "amounts": [
+     110,
+     95,
+     180,
+     60,
+     140
+    ],
+    "highlight": 7,
+    "meCol": "grey",
+    "spotlight": false
+   }
+  },
+  {
+   "say": "Grudzień to żniwa dla resellerów.",
+   "title": [
+    [
+     "GRUDZIEŃ",
+     "w"
+    ],
+    [
+     "TO ŻNIWA.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "bars",
+    "labels": [
+     "STY",
+     "LUT",
+     "MAR",
+     "KWI",
+     "MAJ",
+     "CZE",
+     "LIP",
+     "SIE",
+     "WRZ",
+     "PAŹ",
+     "LIS",
+     "GRU"
+    ],
+    "values": [
+     0.35,
+     0.3,
+     0.4,
+     0.38,
+     0.3,
+     0.25,
+     0.22,
+     0.3,
+     0.5,
+     0.62,
+     0.85,
+     1
+    ],
+    "highlight": [
+     10,
+     11
+    ]
+   }
+  },
+  {
+   "say": "Swetry, kurtki, buty. Na prezent. Na już.",
+   "title": [
+    [
+     "NA PREZENT.",
+     "w"
+    ],
+    [
+     "NA JUŻ.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "icons",
+    "list": [
+     "jumper",
+     "jacket",
+     "gift"
+    ],
+    "labels": [
+     "swetry",
+     "kurtki",
+     "prezenty"
+    ]
+   }
+  },
+  {
+   "say": "Sweter za dwadzieścia pięć złotych schodzi za sto dziesięć.",
+   "title": [
+    [
+     "JEDEN",
+     "w"
+    ],
+    [
+     "SWETER",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "flip",
+    "item": "jumper",
+    "buy": 25,
+    "sell": 110,
+    "profit": true,
+    "profitLabel": "zysku"
+   }
+  },
+  {
+   "say": "Pięć dziennie. Czterysta dwadzieścia pięć złotych.",
+   "title": [
+    [
+     "PIĘĆ",
+     "w"
+    ],
+    [
+     "DZIENNIE.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "items",
+    "n": 5,
+    "item": "jumper",
+    "tag": "+85 zł"
+   },
+   "number": {
+    "value": 425,
+    "from": 0,
+    "suffix": " zł",
+    "y": 1450,
+    "size": 130
+   }
+  },
+  {
+   "say": "Cały grudzień? Ponad trzynaście tysięcy.",
+   "title": [
+    [
+     "CAŁY",
+     "w"
+    ],
+    [
+     "GRUDZIEŃ?",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "calendar",
+    "label": "grudnia",
+    "from": 1,
+    "to": 31
+   },
+   "number": {
+    "value": 13175,
+    "from": 0,
+    "suffix": " zł",
+    "y": 1450,
+    "size": 150
+   },
+   "footnote": true
+  },
+  {
+   "say": "W tym roku nie tylko wydawaj. Zarób na prezenty.",
+   "title": [
+    [
+     "ZARÓB",
+     "w"
+    ],
+    [
+     "NA PREZENTY.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "step"
+   },
+   "final": true,
+   "fx": "hit",
+   "pill": "W TYM ROKU"
+  }
+ ]
+}
