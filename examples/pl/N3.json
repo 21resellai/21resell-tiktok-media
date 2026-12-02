@@ -1,0 +1,192 @@
+{
+ "lang": "pl",
+ "music": false,
+ "tail": 1.0,
+ "title": "Wujek przy stole",
+ "footnote": "* PRZYKŁAD: 4 × 180 ZŁ DZIENNIE × 30 DNI (PRZYCHÓD)",
+ "scenes": [
+  {
+   "say": "Ja pierdolę, znowu to pytanie.",
+   "title": [
+    [
+     "JA P*ERDOLĘ.",
+     "r"
+    ],
+    [
+     "ZNOWU TO PYTANIE.",
+     "w"
+    ]
+   ],
+   "visual": {
+    "type": "spot",
+    "pose": "sit",
+    "grey": true
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Święta. Wujek przy stole: a dziewczynę to już masz?",
+   "title": [
+    [
+     "A DZIEWCZYNĘ",
+     "w"
+    ],
+    [
+     "TO JUŻ MASZ?",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🎄",
+    "size": 380
+   }
+  },
+  {
+   "say": "A ty patrzysz w talerz. Bo jedyne, co masz, to historia przeglądania.",
+   "title": [
+    [
+     "HISTORIA",
+     "w"
+    ],
+    [
+     "PRZEGLĄDANIA.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "feed",
+    "count": 0
+   }
+  },
+  {
+   "say": "W przyszłe święta odpowiesz inaczej.",
+   "title": [
+    [
+     "W PRZYSZŁE ŚWIĘTA",
+     "w"
+    ],
+    [
+     "INACZEJ.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "stairs"
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Bluza za dwadzieścia pięć złotych. Na Vinted sto osiemdziesiąt.",
+   "title": [
+    [
+     "JEDNA",
+     "w"
+    ],
+    [
+     "BLUZA",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "flip",
+    "item": "jumper",
+    "buy": 25,
+    "sell": 180,
+    "profit": true,
+    "profitLabel": "zysku"
+   }
+  },
+  {
+   "say": "Cztery dziennie. Siedemset dwadzieścia złotych.",
+   "title": [
+    [
+     "CZTERY",
+     "w"
+    ],
+    [
+     "DZIENNIE.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "items",
+    "n": 4,
+    "item": "jumper",
+    "tag": "180 zł"
+   },
+   "number": {
+    "value": 720,
+    "from": 0,
+    "suffix": " zł",
+    "y": 1450,
+    "size": 140
+   }
+  },
+  {
+   "say": "Miesiąc? Ponad dwadzieścia jeden tysięcy.",
+   "title": [
+    [
+     "JEDEN",
+     "w"
+    ],
+    [
+     "MIESIĄC?",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "calendar",
+    "label": "dzień",
+    "from": 1,
+    "to": 30
+   },
+   "number": {
+    "value": 21600,
+    "from": 0,
+    "suffix": " zł",
+    "y": 1450,
+    "size": 150
+   },
+   "footnote": true
+  },
+  {
+   "say": "I wtedy to wujek zapyta: jak ty to robisz?",
+   "title": [
+    [
+     "JAK TY",
+     "w"
+    ],
+    [
+     "TO ROBISZ?",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "cash",
+    "n": 6,
+    "band": true
+   }
+  },
+  {
+   "say": "A dziewczyna? Sama się znajdzie.",
+   "title": [
+    [
+     "DZIEWCZYNA?",
+     "w"
+    ],
+    [
+     "SAMA SIĘ ZNAJDZIE.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "😉",
+    "y": 1330
+   },
+   "final": true,
+   "fx": "hit"
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "lang": "pl",
+ "music": false,
+ "tail": 1.0,
+ "title": "Sylwester",
+ "footnote": "* PRZYKŁAD: 2 × 220 ZŁ DZIENNIE × 28 DNI (PRZYCHÓD)",
+ "scenes": [
+  {
+   "say": "Kurwa, sylwester za cztery tygodnie.",
+   "title": [
+    [
+     "K*RWA,",
+     "r"
+    ],
+    [
+     "SYLWESTER.",
+     "w"
+    ]
+   ],
+   "visual": {
+    "type": "calendar",
+    "label": "dni do",
+    "value": 28
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Wszyscy mają plany. A ty? Telefon i zamknięte drzwi.",
+   "title": [
+    [
+     "WSZYSCY MAJĄ PLANY.",
+     "w"
+    ],
+    [
+     "A TY?",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "spot",
+    "pose": "phone",
+    "grey": true
+   }
+  },
+  {
+   "say": "Ona pyta, gdzie idziecie. A ty liczysz drobne.",
+   "title": [
+    [
+     "A TY LICZYSZ",
+     "w"
+    ],
+    [
+     "DROBNE.",
+     "p"
+    ]
+   ],
+   "number": {
+    "value": 12,
+    "from": 0,
+    "suffix": " zł",
+    "color": "w",
+    "size": 200
+   }
+  },
+  {
+   "say": "Koniec z tym.",
+   "title": [
+    [
+     "KONIEC",
+     "w"
+    ],
+    [
+     "Z TYM.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "stairs"
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Kurtka od dostawcy za trzydzieści złotych. Na Vinted schodzi za dwieście dwadzieścia.",
+   "title": [
+    [
+     "JEDNA",
+     "w"
+    ],
+    [
+     "KURTKA",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "flip",
+    "item": "jacket",
+    "buy": 30,
+    "sell": 220,
+    "profit": true,
+    "profitLabel": "zysku"
+   }
+  },
+  {
+   "say": "Dwie dziennie. Czterysta czterdzieści złotych.",
+   "title": [
+    [
+     "DWIE",
+     "w"
+    ],
+    [
+     "DZIENNIE.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "items",
+    "n": 2,
+    "item": "jacket",
+    "tag": "220 zł"
+   },
+   "number": {
+    "value": 440,
+    "from": 0,
+    "suffix": " zł",
+    "y": 1450,
+    "size": 140
+   }
+  },
+  {
+   "say": "Do sylwestra? Ponad dwanaście tysięcy.",
+   "title": [
+    [
+     "DO",
+     "w"
+    ],
+    [
+     "SYLWESTRA.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "calendar",
+    "label": "dzień",
+    "from": 1,
+    "to": 28
+   },
+   "number": {
+    "value": 12320,
+    "from": 0,
+    "suffix": " zł",
+    "y": 1450,
+    "size": 150
+   },
+   "footnote": true
+  },
+  {
+   "say": "Tym razem nie spędzisz go sam.",
+   "title": [
+    [
+     "NIE SPĘDZISZ",
+     "w"
+    ],
+    [
+     "GO SAM.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "😉"
+   }
+  },
+  {
+   "say": "I to ty stawiasz szampana.",
+   "title": [
+    [
+     "TY STAWIASZ",
+     "w"
+    ],
+    [
+     "SZAMPANA.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🍾",
+    "size": 400,
+    "y": 1330
+   },
+   "final": true,
+   "fx": "hit"
+  }
+ ]
+}

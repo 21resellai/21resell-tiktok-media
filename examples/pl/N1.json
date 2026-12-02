@@ -1,0 +1,250 @@
+{
+ "lang": "pl",
+ "music": false,
+ "tail": 1.0,
+ "title": "Grudzień, a ty znowu?",
+ "footnote": "* PRZYKŁAD: 3 × 200 ZŁ DZIENNIE (PRZYCHÓD)",
+ "scenes": [
+  {
+   "say": "Grudzień, a ty znowu walisz konia?",
+   "title": [
+    [
+     "GRUDZIEŃ,",
+     "w"
+    ],
+    [
+     "A TY ZNOWU?",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "spot",
+    "pose": "phone",
+    "grey": true
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "I tak w listopadzie już sobie przejebałeś.",
+   "title": [
+    [
+     "LISTOPAD",
+     "w"
+    ],
+    [
+     "PRZEJ*BANY.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "calendar",
+    "label": "listopada",
+    "from": 1,
+    "to": 30,
+    "purple": false
+   }
+  },
+  {
+   "say": "Znalazłbyś dziewczynę... ale no tak.",
+   "title": [
+    [
+     "ZNALAZŁBYŚ",
+     "w"
+    ],
+    [
+     "DZIEWCZYNĘ...",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "heart"
+   }
+  },
+  {
+   "say": "Żadna cię nie chce, bo nie masz kasy.",
+   "title": [
+    [
+     "ŻADNA CIĘ",
+     "w"
+    ],
+    [
+     "NIE CHCE.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "heart",
+    "broken": true
+   }
+  },
+  {
+   "say": "Zmieńmy to.",
+   "title": [
+    [
+     "ZMIEŃMY",
+     "w"
+    ],
+    [
+     "TO.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "stairs"
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Jedna bluza. Kupiona za dwadzieścia jeden złotych, sprzedana na Vinted za dwieście.",
+   "title": [
+    [
+     "JEDNA",
+     "w"
+    ],
+    [
+     "BLUZA",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "flip",
+    "item": "jumper",
+    "buy": 21,
+    "sell": 200,
+    "profit": true,
+    "profitLabel": "zysku"
+   }
+  },
+  {
+   "say": "Tylko trzy takie bluzy dziennie...",
+   "title": [
+    [
+     "TYLKO TRZY",
+     "w"
+    ],
+    [
+     "DZIENNIE.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "items",
+    "n": 3,
+    "item": "jumper",
+    "tag": "200 zł"
+   }
+  },
+  {
+   "say": "To cztery tysiące dwieście złotych w tydzień.",
+   "title": [
+    [
+     "W JEDEN",
+     "w"
+    ],
+    [
+     "TYDZIEŃ.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "week",
+    "labels": [
+     "pn",
+     "wt",
+     "śr",
+     "cz",
+     "pt",
+     "sb",
+     "nd"
+    ]
+   },
+   "number": {
+    "value": 4200,
+    "from": 0,
+    "suffix": " zł",
+    "y": 1450,
+    "size": 150
+   },
+   "footnote": true
+  },
+  {
+   "say": "W miesiąc? Osiemnaście tysięcy złotych.",
+   "title": [
+    [
+     "W JEDEN",
+     "w"
+    ],
+    [
+     "MIESIĄC?",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "calendar",
+    "label": "dzień",
+    "from": 1,
+    "to": 30
+   },
+   "number": {
+    "value": 18000,
+    "from": 0,
+    "suffix": " zł",
+    "y": 1450,
+    "size": 150
+   },
+   "footnote": true
+  },
+  {
+   "say": "Zaufaj mi. Nie będziesz już musiał sam walić konia.",
+   "title": [
+    [
+     "NIE BĘDZIESZ",
+     "w"
+    ],
+    [
+     "MUSIAŁ SAM.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "😉"
+   }
+  },
+  {
+   "say": "Teraz potrzebujesz tylko dostawcy.",
+   "title": [
+    [
+     "POTRZEBUJESZ",
+     "w"
+    ],
+    [
+     "DOSTAWCY.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "parcels",
+    "n": 6
+   }
+  },
+  {
+   "say": "I już niedługo będziesz ściskać plik pieniędzy zamiast...",
+   "title": [
+    [
+     "PLIK KASY",
+     "w"
+    ],
+    [
+     "ZAMIAST...",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "cashvs"
+   },
+   "final": true,
+   "fx": "hit"
+  }
+ ]
+}
