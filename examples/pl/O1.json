@@ -138,20 +138,20 @@
    "fx": "hit"
   },
   {
-   "say": "Kurtka od dostawcy za czterdzieści złotych. Na Vinted dwieście.",
+   "say": "Bluza od dostawcy za czterdzieści złotych. Na Vinted dwieście.",
    "title": [
     [
      "JEDNA",
      "w"
     ],
     [
-     "KURTKA",
+     "BLUZA",
      "p"
     ]
    ],
    "visual": {
     "type": "flip",
-    "item": "jacket",
+    "item": "jumper",
     "buy": 40,
     "sell": 200,
     "profit": true,
@@ -173,7 +173,7 @@
    "visual": {
     "type": "items",
     "n": 2,
-    "item": "jacket",
+    "item": "jumper",
     "tag": "200 zł"
    },
    "number": {
