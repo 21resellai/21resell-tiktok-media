@@ -1,0 +1,212 @@
+{
+ "lang": "pl",
+ "music": false,
+ "tail": 1.0,
+ "title": "Mikołajki pod kołdrą",
+ "footnote": "* PRZYKŁAD: 3 × 180 ZŁ DZIENNIE × 18 DNI (PRZYCHÓD)",
+ "scenes": [
+  {
+   "say": "Mikołajki, a ty znowu walisz konia pod kołdrą?",
+   "title": [
+    [
+     "MIKOŁAJKI,",
+     "w"
+    ],
+    [
+     "A TY ZNOWU?",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "spot",
+    "pose": "phone",
+    "grey": true
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Ja pierdolę. Jedyne, co dziś rozpakujesz, to chusteczki.",
+   "title": [
+    [
+     "JA P*ERDOLĘ.",
+     "r"
+    ],
+    [
+     "CHUSTECZKI.",
+     "w"
+    ]
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🧻",
+    "size": 320
+   }
+  },
+  {
+   "say": "A w skarpecie? Pusto.",
+   "title": [
+    [
+     "A W SKARPECIE?",
+     "w"
+    ],
+    [
+     "PUSTO.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🧦",
+    "size": 320
+   }
+  },
+  {
+   "say": "A ten, kto sprzedaje na Vinted, wyciąga ze skarpety przelewy.",
+   "title": [
+    [
+     "ON MA",
+     "w"
+    ],
+    [
+     "PRZELEWY.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "transfer",
+    "amounts": [
+     "+180 zł",
+     "+200 zł",
+     "+160 zł"
+    ],
+    "label": "Przelew przychodzący"
+   }
+  },
+  {
+   "say": "Koniec z tym.",
+   "title": [
+    [
+     "KONIEC",
+     "w"
+    ],
+    [
+     "Z TYM.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "stairs"
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Bluza za dwadzieścia złotych. Sprzedana za sto osiemdziesiąt.",
+   "title": [
+    [
+     "JEDNA",
+     "w"
+    ],
+    [
+     "BLUZA",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "flip",
+    "item": "jumper",
+    "buy": 20,
+    "sell": 180,
+    "profit": true,
+    "profitLabel": "zysku"
+   }
+  },
+  {
+   "say": "Trzy dziennie. Pięćset czterdzieści złotych.",
+   "title": [
+    [
+     "TRZY",
+     "w"
+    ],
+    [
+     "DZIENNIE.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "items",
+    "n": 3,
+    "item": "jumper",
+    "tag": "180 zł"
+   },
+   "number": {
+    "value": 540,
+    "from": 0,
+    "suffix": " zł",
+    "y": 1450,
+    "size": 140
+   }
+  },
+  {
+   "say": "Do świąt? Prawie dziesięć tysięcy.",
+   "title": [
+    [
+     "DO",
+     "w"
+    ],
+    [
+     "ŚWIĄT.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "calendar",
+    "label": "grudnia",
+    "from": 6,
+    "to": 24
+   },
+   "number": {
+    "value": 9720,
+    "from": 0,
+    "suffix": " zł",
+    "y": 1450,
+    "size": 150
+   },
+   "footnote": true
+  },
+  {
+   "say": "Ręce dalej zajęte. Tylko tym razem pakowaniem paczek.",
+   "title": [
+    [
+     "RĘCE ZAJĘTE.",
+     "w"
+    ],
+    [
+     "PACZKAMI.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "parcels",
+    "n": 6
+   }
+  },
+  {
+   "say": "Mniej walenia. Więcej wysyłania.",
+   "title": [
+    [
+     "MNIEJ WALENIA.",
+     "w"
+    ],
+    [
+     "WIĘCEJ WYSYŁANIA.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "step"
+   },
+   "final": true,
+   "fx": "hit"
+  }
+ ]
+}

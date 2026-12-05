@@ -1,0 +1,235 @@
+{
+ "lang": "pl",
+ "music": false,
+ "tail": 1.0,
+ "theme": "winter",
+ "title": "Zasłużyłeś na prezent?",
+ "footnote": "* PRZYKŁAD: 2 × 200 ZŁ DZIENNIE × 18 DNI (PRZYCHÓD)",
+ "scenes": [
+  {
+   "say": "Kurwa, Mikołajki.",
+   "title": [
+    [
+     "K*RWA,",
+     "r"
+    ],
+    [
+     "MIKOŁAJKI.",
+     "w"
+    ]
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🎅"
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "I ty, kurwa, myślisz, że zasłużyłeś na prezent?",
+   "title": [
+    [
+     "ZASŁUŻYŁEŚ",
+     "w"
+    ],
+    [
+     "NA PREZENT?",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🎁",
+    "size": 320
+   }
+  },
+  {
+   "say": "Cały rok: od jutra, od poniedziałku, od nowego roku.",
+   "title": [
+    [
+     "CAŁY ROK",
+     "w"
+    ],
+    [
+     "WYMÓWKI.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "cards",
+    "items": [
+     "od jutra",
+     "od poniedziałku",
+     "od nowego roku"
+    ],
+    "cross": true
+   }
+  },
+  {
+   "say": "Zero sprzedanych rzeczy. Zero zarobionych złotówek.",
+   "title": [
+    [
+     "ZERO",
+     "w"
+    ],
+    [
+     "ZROBIONE.",
+     "p"
+    ]
+   ],
+   "number": {
+    "value": 0,
+    "suffix": " zł",
+    "size": 240,
+    "color": "w"
+   }
+  },
+  {
+   "say": "Mikołaj widzi wszystko.",
+   "title": [
+    [
+     "MIKOŁAJ",
+     "w"
+    ],
+    [
+     "WIDZI WSZYSTKO.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "spot",
+    "pose": "phone",
+    "grey": true
+   }
+  },
+  {
+   "say": "W tym roku dostaniesz rózgę.",
+   "title": [
+    [
+     "DOSTANIESZ",
+     "w"
+    ],
+    [
+     "RÓZGĘ.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🎁",
+    "cross": true,
+    "size": 320
+   }
+  },
+  {
+   "say": "Chyba że zaczniesz teraz.",
+   "title": [
+    [
+     "CHYBA ŻE",
+     "w"
+    ],
+    [
+     "ZACZNIESZ TERAZ.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "stairs"
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Kurtka od dostawcy za czterdzieści złotych. Na Vinted dwieście.",
+   "title": [
+    [
+     "JEDNA",
+     "w"
+    ],
+    [
+     "KURTKA",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "flip",
+    "item": "jacket",
+    "buy": 40,
+    "sell": 200,
+    "profit": true,
+    "profitLabel": "zysku"
+   }
+  },
+  {
+   "say": "Dwie dziennie. Czterysta złotych.",
+   "title": [
+    [
+     "DWIE",
+     "w"
+    ],
+    [
+     "DZIENNIE.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "items",
+    "n": 2,
+    "item": "jacket",
+    "tag": "200 zł"
+   },
+   "number": {
+    "value": 400,
+    "from": 0,
+    "suffix": " zł",
+    "y": 1450,
+    "size": 140
+   }
+  },
+  {
+   "say": "Do świąt? Ponad siedem tysięcy.",
+   "title": [
+    [
+     "DO",
+     "w"
+    ],
+    [
+     "ŚWIĄT.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "calendar",
+    "label": "grudnia",
+    "from": 6,
+    "to": 24
+   },
+   "number": {
+    "value": 7200,
+    "from": 0,
+    "suffix": " zł",
+    "y": 1450,
+    "size": 150
+   },
+   "footnote": true
+  },
+  {
+   "say": "W tym roku to ty jesteś Mikołajem.",
+   "title": [
+    [
+     "TO TY JESTEŚ",
+     "w"
+    ],
+    [
+     "MIKOŁAJEM.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🎅",
+    "y": 1330
+   },
+   "final": true,
+   "fx": "hit"
+  }
+ ]
+}

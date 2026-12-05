@@ -1,0 +1,203 @@
+{
+ "lang": "pl",
+ "music": false,
+ "tail": 1.0,
+ "theme": "winter",
+ "title": "Mikołaj istnieje",
+ "footnote": "* PRZYKŁAD: 160 ZŁ ZYSKU × 10 SZTUK",
+ "scenes": [
+  {
+   "say": "Pamiętasz, jak jako dziecko czekałeś na Mikołaja?",
+   "title": [
+    [
+     "PAMIĘTASZ,",
+     "w"
+    ],
+    [
+     "JAK CZEKAŁEŚ?",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🎅"
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Rano pod poduszką coś było. I radość na cały dzień.",
+   "title": [
+    [
+     "RADOŚĆ",
+     "w"
+    ],
+    [
+     "NA CAŁY DZIEŃ.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🎁",
+    "size": 320
+   }
+  },
+  {
+   "say": "Dziś to ty możesz dać komuś taki dzień.",
+   "title": [
+    [
+     "DZIŚ TO TY",
+     "w"
+    ],
+    [
+     "DAJESZ PREZENT.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "spot",
+    "purple": true
+   }
+  },
+  {
+   "say": "Mamie. Siostrze. Dziewczynie.",
+   "title": [
+    [
+     "DLA",
+     "w"
+    ],
+    [
+     "BLISKICH.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "icons",
+    "list": [
+     "gift",
+     "bag",
+     "gift"
+    ],
+    "labels": [
+     "mama",
+     "siostra",
+     "dziewczyna"
+    ]
+   }
+  },
+  {
+   "say": "Tylko za co, kurwa?",
+   "title": [
+    [
+     "TYLKO",
+     "w"
+    ],
+    [
+     "ZA CO?",
+     "p"
+    ]
+   ],
+   "number": {
+    "value": 0,
+    "suffix": " zł",
+    "size": 240,
+    "color": "w"
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Tu zaczyna się reselling.",
+   "title": [
+    [
+     "TU ZACZYNA SIĘ",
+     "w"
+    ],
+    [
+     "RESELLING.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "stairs"
+   }
+  },
+  {
+   "say": "Kurtka za trzydzieści złotych. Na Vinted sto dziewięćdziesiąt.",
+   "title": [
+    [
+     "JEDNA",
+     "w"
+    ],
+    [
+     "KURTKA",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "flip",
+    "item": "jacket",
+    "buy": 30,
+    "sell": 190,
+    "profit": true,
+    "profitLabel": "zysku"
+   }
+  },
+  {
+   "say": "Dziesięć takich do świąt. Tysiąc sześćset złotych na rękę.",
+   "title": [
+    [
+     "10 SZTUK",
+     "w"
+    ],
+    [
+     "DO ŚWIĄT.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "notif",
+    "n": 10,
+    "title": "Sprzedane!",
+    "body": "Kurtka zimowa · 190 zł"
+   },
+   "footnote": true
+  },
+  {
+   "say": "Na prezenty dla wszystkich. I jeszcze zostanie.",
+   "title": [
+    [
+     "PREZENTY",
+     "w"
+    ],
+    [
+     "DLA WSZYSTKICH.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "cash",
+    "n": 6
+   }
+  },
+  {
+   "say": "Mikołaj istnieje. To ty.",
+   "title": [
+    [
+     "MIKOŁAJ ISTNIEJE.",
+     "w"
+    ],
+    [
+     "TO TY.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🎅",
+    "y": 1330
+   },
+   "final": true,
+   "fx": "hit"
+  }
+ ]
+}

@@ -15,11 +15,14 @@ function titleLines(title, maxW = 720, maxSize = 96, minSize = 48, maxLines = 2)
   const words = []; (title || []).forEach(([txt, c]) => String(txt).split(' ').filter(Boolean).forEach(w => words.push([w.toUpperCase(), COL(c)])));
   if (!words.length) return { lines: [], size: 0 };
   const width = (ws, s) => ws.reduce((a, [w]) => a + TW(ctx, w, s, 'POPB', s * .13), 0) + (ws.length - 1) * s * .32;
-  for (let s = maxSize; s >= minSize; s -= 4) {
-    const ph = (title || []).map(([txt, c]) => String(txt).split(' ').filter(Boolean).map(w => [w.toUpperCase(), COL(c)]));
+  const ph = (title || []).map(([txt, c]) => String(txt).split(' ').filter(Boolean).map(w => [w.toUpperCase(), COL(c)]));
+  // pass 1: keep the author's phrases intact (one line, or one phrase per line) down to a readable size
+  for (let s = maxSize; s >= Math.max(minSize, 64); s -= 4) {
     if (width(words, s) <= maxW) return { lines: [words], size: s };
     if (ph.length >= 2 && ph.length <= maxLines && ph.every(l => width(l, s) <= maxW)) return { lines: ph, size: s };
-    // best balanced split into 2..maxLines lines (brute force over break points)
+  }
+  // pass 2: best balanced split
+  for (let s = maxSize; s >= minSize; s -= 4) {
     let best = null; const N = words.length;
     const tryCuts = cuts => { const L = []; let a = 0; for (const c of cuts.concat([N])) { L.push(words.slice(a, c)); a = c; } const m = Math.max(...L.map(l => width(l, s))); if (m <= maxW && (!best || L.length < best.L.length || (L.length === best.L.length && m < best.m))) best = { L, m }; };
     for (let a = 1; a < N; a++) { tryCuts([a]); if (maxLines >= 3) for (let b = a + 1; b < N; b++) tryCuts([a, b]); }
