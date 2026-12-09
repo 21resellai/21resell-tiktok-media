@@ -158,6 +158,66 @@ function sceneFn(i) {
   };
 }
 
+
+// ---------- retention progress bar + chapters (SC.progress) ----------
+// perceived progress: fast at the start, smoothly slowing down; reaches 100% exactly when the last word ends
+const PGE = x => { x = clamp(x); return .4 * x + .6 * (1 - Math.pow(1 - x, 2.4)); };
+const PG = SC.progress || null;
+const PINK = '#E9A8FF', PINK2 = '#C77DFF', PINKG = '#E38BFF';
+function drawProgress(t) {
+  if (!PG) return;
+  const T0 = S(0), T1 = E(LAST) + .25, gx = (t - T0) / (T1 - T0), g = PGE(gx);
+  const pos = PG.pos || 'top';
+  const barY = pos === 'top' ? 306 : pos === 'split' ? 250 : 1540;
+  const chipY = pos === 'top' ? 228 : pos === 'split' ? 1606 : 1612;
+  const X0 = 70, X1 = 1010, BW = X1 - X0;
+  const intro = eOC(P(t, 0, .35)), outA = 1 - eIC(P(t, END - .7, END));
+  const A = intro * outA; if (A <= 0) return;
+  const CH = (PG.chapters || []).map((c, i, arr) => ({ ...c, ts: S(c.from), te: i < arr.length - 1 ? S(arr[i + 1].from) : T1 }));
+  // ---- bar ----
+  ctx.save(); ctx.globalAlpha *= A;
+  RR(ctx, X0, barY - 7, BW, 14, 7); ctx.fillStyle = 'rgba(255,255,255,.10)'; ctx.fill();
+  ctx.strokeStyle = 'rgba(255,255,255,.08)'; ctx.lineWidth = 1.5; ctx.stroke();
+  // chapter ticks at their *perceived* positions so the fill crosses them exactly when the chapter changes
+  CH.slice(1).forEach(c => { const x = X0 + BW * PGE((c.ts - T0) / (T1 - T0)); ctx.fillStyle = 'rgba(7,6,11,.95)'; ctx.fillRect(x - 3, barY - 7, 6, 14); });
+  const fw = Math.max(12, BW * g);
+  const gr = ctx.createLinearGradient(X0, 0, X0 + fw, 0); gr.addColorStop(0, PINK2); gr.addColorStop(1, PINK);
+  ctx.save(); RR(ctx, X0, barY - 7, fw, 14, 7); ctx.clip(); ctx.fillStyle = gr; ctx.shadowColor = PINKG; ctx.shadowBlur = 22; ctx.fillRect(X0, barY - 7, fw, 14);
+  CH.slice(1).forEach(c => { const x = X0 + BW * PGE((c.ts - T0) / (T1 - T0)); ctx.shadowBlur = 0; ctx.fillStyle = 'rgba(7,6,11,.9)'; ctx.fillRect(x - 3, barY - 7, 6, 14); });
+  // moving shine
+  const sx = X0 + ((t * 420) % (fw + 200)) - 100; const sg = ctx.createLinearGradient(sx - 60, 0, sx + 60, 0); sg.addColorStop(0, 'rgba(255,255,255,0)'); sg.addColorStop(.5, 'rgba(255,255,255,.45)'); sg.addColorStop(1, 'rgba(255,255,255,0)'); ctx.fillStyle = sg; ctx.fillRect(sx - 60, barY - 6, 120, 12);
+  ctx.restore();
+  // glowing head
+  const hx = X0 + fw, pulse = 1 + Math.sin(t * 7) * .12;
+  ctx.fillStyle = '#fff'; ctx.shadowColor = PINKG; ctx.shadowBlur = 26; ctx.beginPath(); ctx.arc(hx, barY, 9 * pulse, 0, 6.2832); ctx.fill();
+  ctx.restore();
+  // ---- chapters ----
+  const n = CH.length; if (!n) return;
+  const gap = 14, cw = (BW - gap * (n - 1)) / n, chH = 78;
+  CH.forEach((c, i) => {
+    const cur = t >= c.ts && t < c.te, done = t >= c.te, x = X0 + i * (cw + gap), cx = x + cw / 2;
+    const appear = i === 0 ? eOB(P(t, .05, .45), 2.2) : eOC(P(t, .25 + i * .12, .55 + i * .12));
+    if (appear <= 0) return;
+    const pop = cur ? 1 + .1 * Math.sin(Math.PI * clamp((t - c.ts) / .32)) : 1;
+    const lp = cur ? PGE((t - c.ts) / (c.te - c.ts)) : done ? 1 : 0;
+    ctx.save(); ctx.globalAlpha *= A * clamp(appear * 1.2); ctx.translate(cx, chipY); const sc2 = (i === 0 ? clamp(appear, 0, 1.25) : 1) * pop; ctx.scale(sc2, sc2);
+    RR(ctx, -cw / 2, -chH / 2, cw, chH, chH / 2); ctx.fillStyle = cur ? 'rgba(40,22,64,.92)' : done ? 'rgba(30,18,48,.88)' : 'rgba(16,14,22,.86)'; ctx.fill();
+    // inner fill (eased like the main bar)
+    if (lp > 0) { ctx.save(); RR(ctx, -cw / 2, -chH / 2, cw, chH, chH / 2); ctx.clip(); const fg = ctx.createLinearGradient(-cw / 2, 0, cw / 2, 0); fg.addColorStop(0, cur ? 'rgba(199,125,255,.42)' : 'rgba(199,125,255,.22)'); fg.addColorStop(1, cur ? 'rgba(233,168,255,.55)' : 'rgba(233,168,255,.25)'); ctx.fillStyle = fg; ctx.fillRect(-cw / 2, -chH / 2, cw * lp, chH);
+      if (cur) { ctx.fillStyle = '#fff'; ctx.shadowColor = PINKG; ctx.shadowBlur = 14; ctx.fillRect(-cw / 2 + cw * lp - 2, -chH / 2 + 8, 3, chH - 16); } ctx.restore(); }
+    RR(ctx, -cw / 2, -chH / 2, cw, chH, chH / 2);
+    ctx.lineWidth = cur ? 3.5 : 2; ctx.strokeStyle = cur ? PINK : done ? 'rgba(214,160,255,.6)' : 'rgba(255,255,255,.13)';
+    if (cur) { ctx.shadowColor = PINKG; ctx.shadowBlur = 26 + Math.sin(t * 6) * 6; } ctx.stroke(); ctx.shadowBlur = 0;
+    const ta = cur ? 1 : done ? .78 : .32;
+    ctx.globalAlpha *= ta; const ew = 38; let fs = 27; const label = c.t || '';
+    while (fs > 16 && ew + 8 + TW(ctx, label, fs, 'POPB', fs * .1) > cw - 34) fs -= 1;
+    const tw = TW(ctx, label, fs, 'POPB', fs * .1), tot = ew + 8 + tw, ex = -tot / 2 + ew / 2;
+    ctx.font = '34px "Noto Color Emoji"'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(c.e || '', ex, 3);
+    T(ctx, label, ex + ew / 2 + 8, fs * .36, fs, 'POPB', cur ? '#fff' : '#E9DDFF', 'left', fs * .1);
+    ctx.restore();
+  });
+}
+
 SCENE_FN = (t) => {
   bgM(t);
   if (SC.theme === 'winter') snow(t, 55, .55, 1);
@@ -169,6 +229,8 @@ SCENE_FN = (t) => {
   const fe = P(t, END - .7, END); if (fe > 0) { ctx.fillStyle = `rgba(0,0,0,${eIC(fe)})`; ctx.fillRect(0, 0, W, H); }
 };
 window.EVENTS = { whoosh: [], boom: [] };
+// overlay after the camera sway so the bar/chapters stay rock steady
+if (PG) { const _sway = swayFrame; swayFrame = function (t) { _sway(t); ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; drawProgress(t); ctx.restore(); }; }
 
 // ---------- light (white, clean) theme: draw the dark look, then invert lightness keeping hues ----------
 if (SC.bg === 'light') {

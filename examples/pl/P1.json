@@ -1,0 +1,252 @@
+{
+ "lang": "pl",
+ "music": false,
+ "tail": 1.0,
+ "title": "Flamingi",
+ "footnote": "* PRZYKŁAD: 145 ZŁ ZYSKU × 3 DZIENNIE × 30 DNI",
+ "progress": {
+  "pos": "top",
+  "chapters": [
+   {
+    "e": "🦩",
+    "t": "FAKT",
+    "from": 0
+   },
+   {
+    "e": "🤡",
+    "t": "TY",
+    "from": 4
+   },
+   {
+    "e": "💸",
+    "t": "VINTED",
+    "from": 6
+   },
+   {
+    "e": "🏁",
+    "t": "WYNIK",
+    "from": 10
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "Dlaczego flamingi są różowe?",
+   "title": [
+    [
+     "DLACZEGO FLAMINGI",
+     "w"
+    ],
+    [
+     "SĄ RÓŻOWE?",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🦩"
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Rodzą się szare. Różowe robią się dopiero od jedzenia.",
+   "title": [
+    [
+     "RODZĄ SIĘ",
+     "w"
+    ],
+    [
+     "SZARE.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🐣",
+    "size": 320
+   }
+  },
+  {
+   "say": "Jedzą małe skorupiaki i algi pełne karotenu.",
+   "title": [
+    [
+     "SKORUPIAKI",
+     "w"
+    ],
+    [
+     "I ALGI.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🦐",
+    "size": 320
+   }
+  },
+  {
+   "say": "I właśnie dlatego...",
+   "title": [
+    [
+     "I WŁAŚNIE",
+     "w"
+    ],
+    [
+     "DLATEGO...",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🦩",
+    "size": 300
+   }
+  },
+  {
+   "say": "Dobra, chuj cię to obchodzi.",
+   "title": [
+    [
+     "CH*J CIĘ TO",
+     "r"
+    ],
+    [
+     "OBCHODZI.",
+     "w"
+    ]
+   ],
+   "visual": {
+    "type": "pause"
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Trzecia w nocy, a ty oglądasz flamingi, bo nawet walić konia już ci się nie chce.",
+   "title": [
+    [
+     "TRZECIA W NOCY.",
+     "w"
+    ],
+    [
+     "FLAMINGI.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "spot",
+    "pose": "phone",
+    "grey": true
+   }
+  },
+  {
+   "say": "Ale skoro zostałeś... pokażę ci coś lepszego.",
+   "title": [
+    [
+     "SKORO",
+     "w"
+    ],
+    [
+     "ZOSTAŁEŚ...",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "stairs"
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Bluza za dwadzieścia pięć złotych. Na Vinted sto siedemdziesiąt.",
+   "title": [
+    [
+     "JEDNA",
+     "w"
+    ],
+    [
+     "BLUZA",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "flip",
+    "item": "jumper",
+    "buy": 25,
+    "sell": 170,
+    "profit": true,
+    "profitLabel": "zysku"
+   }
+  },
+  {
+   "say": "Trzy dziennie. Czterysta trzydzieści pięć złotych na rękę.",
+   "title": [
+    [
+     "TRZY",
+     "w"
+    ],
+    [
+     "DZIENNIE.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "items",
+    "n": 3,
+    "item": "jumper",
+    "tag": "+145 zł"
+   },
+   "number": {
+    "value": 435,
+    "from": 0,
+    "suffix": " zł",
+    "y": 1440,
+    "size": 140
+   }
+  },
+  {
+   "say": "Miesiąc? Ponad trzynaście tysięcy.",
+   "title": [
+    [
+     "JEDEN",
+     "w"
+    ],
+    [
+     "MIESIĄC?",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "calendar",
+    "label": "dzień",
+    "from": 1,
+    "to": 30
+   },
+   "number": {
+    "value": 13050,
+    "from": 0,
+    "suffix": " zł",
+    "y": 1440,
+    "size": 150
+   },
+   "footnote": true
+  },
+  {
+   "say": "Mniej flamingów. Więcej sprzedaży.",
+   "title": [
+    [
+     "MNIEJ FLAMINGÓW.",
+     "w"
+    ],
+    [
+     "WIĘCEJ SPRZEDAŻY.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🦩",
+    "y": 1330
+   },
+   "final": true,
+   "fx": "hit"
+  }
+ ]
+}

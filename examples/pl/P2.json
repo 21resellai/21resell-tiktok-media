@@ -1,0 +1,240 @@
+{
+ "lang": "pl",
+ "music": false,
+ "tail": 1.0,
+ "title": "Sigma",
+ "footnote": "* PRZYKŁAD: 135 ZŁ ZYSKU × 5 DZIENNIE × 30 DNI",
+ "progress": {
+  "pos": "bottom",
+  "chapters": [
+   {
+    "e": "🤡",
+    "t": "TY",
+    "from": 0
+   },
+   {
+    "e": "🗿",
+    "t": "SIGMA",
+    "from": 2
+   },
+   {
+    "e": "💸",
+    "t": "KASA",
+    "from": 6
+   },
+   {
+    "e": "🏁",
+    "t": "FINAŁ",
+    "from": 9
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "Kurwa, prawdziwa sigma nie wali konia o trzeciej w nocy.",
+   "title": [
+    [
+     "K*RWA,",
+     "r"
+    ],
+    [
+     "SIGMA TAK NIE ROBI.",
+     "w"
+    ]
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🗿"
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "A ty robisz to trzy razy dziennie i nazywasz to rutyną.",
+   "title": [
+    [
+     "3× DZIENNIE.",
+     "w"
+    ],
+    [
+     "„RUTYNA”.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🤡",
+    "size": 320
+   }
+  },
+  {
+   "say": "Sigma ma inną rutynę.",
+   "title": [
+    [
+     "RUTYNA",
+     "w"
+    ],
+    [
+     "SIGMY.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "spot",
+    "purple": true
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Szósta rano: kawa. Siódma: pięć bluz wystawionych na Vinted.",
+   "title": [
+    [
+     "6:00 KAWA.",
+     "w"
+    ],
+    [
+     "7:00 VINTED.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "cards",
+    "items": [
+     "06:00  kawa",
+     "07:00  5 bluz wystawionych",
+     "10:00  pierwsza sprzedaż"
+    ],
+    "sit": false
+   }
+  },
+  {
+   "say": "Dziesiąta: pierwsza sprzedana.",
+   "title": [
+    [
+     "10:00",
+     "w"
+    ],
+    [
+     "SPRZEDANE.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "notif",
+    "n": 1,
+    "title": "Sprzedane!",
+    "body": "Bluza vintage · 160 zł"
+   }
+  },
+  {
+   "say": "Wieczorem? Pakuje paczki, a nie chusteczki.",
+   "title": [
+    [
+     "PACZKI,",
+     "w"
+    ],
+    [
+     "NIE CHUSTECZKI.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "parcels",
+    "n": 6
+   }
+  },
+  {
+   "say": "Bluza za dwadzieścia pięć złotych. Na Vinted sto sześćdziesiąt.",
+   "title": [
+    [
+     "JEDNA",
+     "w"
+    ],
+    [
+     "BLUZA",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "flip",
+    "item": "jumper",
+    "buy": 25,
+    "sell": 160,
+    "profit": true,
+    "profitLabel": "zysku"
+   }
+  },
+  {
+   "say": "Pięć dziennie. Sześćset siedemdziesiąt pięć złotych zysku.",
+   "title": [
+    [
+     "PIĘĆ",
+     "w"
+    ],
+    [
+     "DZIENNIE.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "items",
+    "n": 5,
+    "item": "jumper",
+    "tag": "+135 zł"
+   },
+   "number": {
+    "value": 675,
+    "from": 0,
+    "suffix": " zł",
+    "y": 1420,
+    "size": 130
+   }
+  },
+  {
+   "say": "Miesiąc? Ponad dwadzieścia tysięcy.",
+   "title": [
+    [
+     "JEDEN",
+     "w"
+    ],
+    [
+     "MIESIĄC?",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "calendar",
+    "label": "dzień",
+    "from": 1,
+    "to": 30
+   },
+   "number": {
+    "value": 20250,
+    "from": 0,
+    "suffix": " zł",
+    "y": 1420,
+    "size": 140
+   },
+   "footnote": true
+  },
+  {
+   "say": "Bądź sigmą. Nie klaunem.",
+   "title": [
+    [
+     "BĄDŹ SIGMĄ.",
+     "w"
+    ],
+    [
+     "NIE KLAUNEM.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🗿",
+    "y": 1300
+   },
+   "final": true,
+   "fx": "hit"
+  }
+ ]
+}

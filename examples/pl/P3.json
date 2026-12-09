@@ -1,0 +1,239 @@
+{
+ "lang": "pl",
+ "music": false,
+ "tail": 1.0,
+ "title": "Zostałeś",
+ "footnote": "* PRZYKŁAD: 130 ZŁ ZYSKU × 4 DZIENNIE × 30 DNI",
+ "progress": {
+  "pos": "split",
+  "chapters": [
+   {
+    "e": "👀",
+    "t": "ZOSTAŁEŚ",
+    "from": 0
+   },
+   {
+    "e": "👕",
+    "t": "BLUZA",
+    "from": 3
+   },
+   {
+    "e": "💰",
+    "t": "LICZBY",
+    "from": 6
+   },
+   {
+    "e": "🔑",
+    "t": "SEKRET",
+    "from": 8
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "Większość ludzi przewinie to w trzy sekundy.",
+   "title": [
+    [
+     "WIĘKSZOŚĆ",
+     "w"
+    ],
+    [
+     "PRZEWINIE.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "feed",
+    "count": 0
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Ty też chciałeś. Ale zostałeś.",
+   "title": [
+    [
+     "ALE TY",
+     "w"
+    ],
+    [
+     "ZOSTAŁEŚ.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "👀",
+    "size": 320
+   }
+  },
+  {
+   "say": "Dobra. To dostaniesz coś, czego oni nie wiedzą.",
+   "title": [
+    [
+     "CZEGO ONI",
+     "w"
+    ],
+    [
+     "NIE WIEDZĄ.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "spot",
+    "purple": true
+   }
+  },
+  {
+   "say": "Ta bluza kosztowała dwadzieścia złotych.",
+   "title": [
+    [
+     "TA BLUZA",
+     "w"
+    ],
+    [
+     "20 ZŁ.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "item",
+    "item": "jumper",
+    "price": 20
+   }
+  },
+  {
+   "say": "Na Vinted poszła za sto pięćdziesiąt. W jeden dzień.",
+   "title": [
+    [
+     "W JEDEN",
+     "w"
+    ],
+    [
+     "DZIEŃ.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "flip",
+    "item": "jumper",
+    "buy": 20,
+    "sell": 150,
+    "profit": true,
+    "profitLabel": "zysku"
+   }
+  },
+  {
+   "say": "Bez sklepu. Bez magazynu. Z pokoju.",
+   "title": [
+    [
+     "BEZ SKLEPU.",
+     "w"
+    ],
+    [
+     "Z POKOJU.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "cards",
+    "items": [
+     "sklep",
+     "magazyn",
+     "firma na start"
+    ],
+    "cross": true,
+    "sit": false
+   }
+  },
+  {
+   "say": "Cztery takie dziennie to pięćset dwadzieścia złotych na rękę.",
+   "title": [
+    [
+     "CZTERY",
+     "w"
+    ],
+    [
+     "DZIENNIE.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "items",
+    "n": 4,
+    "item": "jumper",
+    "tag": "+130 zł"
+   },
+   "number": {
+    "value": 520,
+    "from": 0,
+    "suffix": " zł",
+    "y": 1440,
+    "size": 140
+   }
+  },
+  {
+   "say": "A miesiąc? Ponad piętnaście tysięcy.",
+   "title": [
+    [
+     "JEDEN",
+     "w"
+    ],
+    [
+     "MIESIĄC?",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "calendar",
+    "label": "dzień",
+    "from": 1,
+    "to": 30
+   },
+   "number": {
+    "value": 15600,
+    "from": 0,
+    "suffix": " zł",
+    "y": 1440,
+    "size": 150
+   },
+   "footnote": true
+  },
+  {
+   "say": "Chcesz wiedzieć, w czym sekret?",
+   "title": [
+    [
+     "CHCESZ",
+     "w"
+    ],
+    [
+     "SEKRET?",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🔑",
+    "size": 320
+   }
+  },
+  {
+   "say": "Kurwa, w dostawcy. Tylko w dostawcy.",
+   "title": [
+    [
+     "K*RWA,",
+     "r"
+    ],
+    [
+     "DOSTAWCA.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "parcels",
+    "n": 6
+   },
+   "final": true,
+   "fx": "hit"
+  }
+ ]
+}
