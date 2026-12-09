@@ -120,21 +120,31 @@
    "fx": "hit"
   },
   {
-   "say": "Trzecia w nocy, a ty oglądasz flamingi, bo nawet walić konia już ci się nie chce.",
+   "say": "Czas leci, wszyscy wokół się bogacą, a ty oglądasz flamingi, bo nawet walić konia już ci się nie chce.",
    "title": [
     [
-     "TRZECIA W NOCY.",
+     "CZAS LECI.",
      "w"
     ],
     [
-     "FLAMINGI.",
+     "A TY FLAMINGI.",
      "p"
     ]
    ],
    "visual": {
-    "type": "spot",
-    "pose": "phone",
-    "grey": true
+    "type": "crowd",
+    "n": 10,
+    "money": true,
+    "amounts": [
+     120,
+     95,
+     180,
+     140,
+     160
+    ],
+    "highlight": 7,
+    "meCol": "grey",
+    "spotlight": false
    }
   },
   {

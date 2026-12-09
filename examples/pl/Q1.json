@@ -1,0 +1,246 @@
+{
+ "lang": "pl",
+ "music": false,
+ "tail": 1.0,
+ "title": "Póki są",
+ "footnote": "* PRZYKŁAD: 125 ZŁ ZYSKU × 3 DZIENNIE × 30 DNI",
+ "progress": {
+  "pos": "top",
+  "chapters": [
+   {
+    "e": "👨‍👩‍👦",
+    "t": "RODZICE",
+    "from": 0
+   },
+   {
+    "e": "⏳",
+    "t": "CZAS",
+    "from": 3
+   },
+   {
+    "e": "💸",
+    "t": "PLAN",
+    "from": 6
+   },
+   {
+    "e": "🤍",
+    "t": "ONI",
+    "from": 9
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "Twoja mama ma coraz więcej siwych włosów.",
+   "title": [
+    [
+     "SIWE WŁOSY",
+     "w"
+    ],
+    [
+     "MAMY.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "👩‍🦳"
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Tata dalej wstaje do pracy, chociaż bolą go plecy.",
+   "title": [
+    [
+     "TATA DALEJ",
+     "w"
+    ],
+    [
+     "WSTAJE DO PRACY.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "👨‍🦳"
+   }
+  },
+  {
+   "say": "Ile jeszcze świąt spędzicie razem?",
+   "title": [
+    [
+     "ILE JESZCZE",
+     "w"
+    ],
+    [
+     "ŚWIĄT RAZEM?",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🎄",
+    "size": 320
+   }
+  },
+  {
+   "say": "Kurwa, policz to. To się kiedyś skończy.",
+   "title": [
+    [
+     "K*RWA,",
+     "r"
+    ],
+    [
+     "POLICZ TO.",
+     "w"
+    ]
+   ],
+   "visual": {
+    "type": "dots",
+    "n": 30,
+    "cols": 6,
+    "gap": 120,
+    "r": 32
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "A ty dalej mówisz: kiedyś im się odwdzięczę.",
+   "title": [
+    [
+     "„KIEDYŚ",
+     "w"
+    ],
+    [
+     "SIĘ ODWDZIĘCZĘ”.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "cards",
+    "items": [
+     "kiedyś im się odwdzięczę"
+    ]
+   }
+  },
+  {
+   "say": "Kiedyś to nie jest data.",
+   "title": [
+    [
+     "KIEDYŚ",
+     "w"
+    ],
+    [
+     "TO NIE DATA.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "hourglass"
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Zacznij teraz. Od jednej bluzy.",
+   "title": [
+    [
+     "ZACZNIJ",
+     "w"
+    ],
+    [
+     "TERAZ.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "stairs"
+   }
+  },
+  {
+   "say": "Kupiona za dwadzieścia pięć złotych. Sprzedana na Vinted za sto pięćdziesiąt.",
+   "title": [
+    [
+     "JEDNA",
+     "w"
+    ],
+    [
+     "BLUZA",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "flip",
+    "item": "jumper",
+    "buy": 25,
+    "sell": 150,
+    "profit": true,
+    "profitLabel": "zysku"
+   }
+  },
+  {
+   "say": "Trzy dziennie. Ponad jedenaście tysięcy w miesiąc.",
+   "title": [
+    [
+     "JEDEN",
+     "w"
+    ],
+    [
+     "MIESIĄC.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "calendar",
+    "label": "dzień",
+    "from": 1,
+    "to": 30
+   },
+   "number": {
+    "value": 11250,
+    "from": 0,
+    "suffix": " zł",
+    "y": 1440,
+    "size": 150
+   },
+   "footnote": true
+  },
+  {
+   "say": "I pierwszy raz to ty zabierzesz ich na wakacje.",
+   "title": [
+    [
+     "TY ZABIERASZ",
+     "w"
+    ],
+    [
+     "ICH NA WAKACJE.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "✈️",
+    "size": 320
+   }
+  },
+  {
+   "say": "Zrób to, póki są.",
+   "title": [
+    [
+     "ZRÓB TO,",
+     "w"
+    ],
+    [
+     "PÓKI SĄ.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🤍",
+    "y": 1330
+   },
+   "final": true,
+   "fx": "hit"
+  }
+ ]
+}

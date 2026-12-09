@@ -55,10 +55,11 @@ def load_mono(path):
     return x.astype(np.float32) / 32768
 
 
-def speech_runs(x):
+def speech_runs(x, db=-36):
     hop = int(SR * .01); n = len(x) // hop
     env = np.sqrt((x[:n * hop].reshape(n, hop) ** 2).mean(1) + 1e-12); db = 20 * np.log10(env)
-    ref = np.percentile(db[db > -80], 95); on = db > ref - 38
+    DB_REL = globals().get('VAD_DB', -38)
+    ref = np.percentile(db[db > -80], 95); on = db > ref + DB_REL
     runs, i = [], 0
     while i < n:
         if on[i]:
@@ -80,7 +81,7 @@ def compress(x, runs):
     fade = int(.008 * SR)
     for k, (a, b) in enumerate(runs):
         if k:
-            g = min(GAP_MAX, a - runs[k - 1][1]); out.append(np.zeros(int(max(0, g) * SR), np.float32)); t_new += max(0, g)
+            g = min(globals().get('GAP', GAP_MAX), a - runs[k - 1][1]); out.append(np.zeros(int(max(0, g) * SR), np.float32)); t_new += max(0, g)
         seg = x[int(a * SR):int(b * SR)].copy()
         if len(seg) > 2 * fade: seg[:fade] *= np.linspace(0, 1, fade); seg[-fade:] *= np.linspace(1, 0, fade)
         segs.append((a, b, t_new)); out.append(seg); t_new += len(seg) / SR
@@ -125,6 +126,8 @@ def windows_from_pauses(runs, says):
 
 
 def voice(script, out, wav=None):
+    global GAP, VAD_DB
+    GAP = script.get('gap', 0.09); VAD_DB = script.get('vad_db', -34)   # tight TikTok pacing: pauses cut to ~0.09 s
     says = [s['say'] for s in script['scenes']]
     if wav:
         x = load_mono(wav); runs = speech_runs(x); win = windows_from_pauses(runs, says)
@@ -134,6 +137,9 @@ def voice(script, out, wav=None):
         else: al = tts(' '.join(says), mp3); json.dump(al, open(alj, 'w'))
         if '--tts-only' in sys.argv: print('TTS saved', mp3, alj); sys.exit(0)
         x = load_mono(mp3); runs = speech_runs(x); win = windows_from_alignment(al, says)
+    if script.get('runs'):
+        win = [[runs[a][0] + .04, runs[b][1] - .04] for a, b in script['runs']]
+    print('RUNS', ' '.join(f'{i}:{a:.2f}-{b:.2f}' for i, (a, b) in enumerate(runs)))
     y, m = compress(x, runs)
     vo = [[round(m(a) + LEAD, 3), round(m(b) + LEAD, 3)] for a, b in win]
     for i in range(1, len(vo)):  # monotonic, no overlap

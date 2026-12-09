@@ -1,0 +1,236 @@
+{
+ "lang": "pl",
+ "music": false,
+ "tail": 1.0,
+ "title": "Żeby nie musiało pytać",
+ "footnote": "* PRZYKŁAD: 150 ZŁ ZYSKU × 2 DZIENNIE × 30 DNI",
+ "progress": {
+  "pos": "split",
+  "chapters": [
+   {
+    "e": "🧒",
+    "t": "PYTANIE",
+    "from": 0
+   },
+   {
+    "e": "🪞",
+    "t": "TY",
+    "from": 4
+   },
+   {
+    "e": "🧱",
+    "t": "START",
+    "from": 7
+   },
+   {
+    "e": "🤍",
+    "t": "DLA NICH",
+    "from": 9
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "Kiedyś twoje dziecko zapyta: czemu nas na to nie stać?",
+   "title": [
+    [
+     "CZEMU NAS",
+     "w"
+    ],
+    [
+     "NIE STAĆ?",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🧒"
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "I co mu powiesz?",
+   "title": [
+    [
+     "I CO MU",
+     "w"
+    ],
+    [
+     "POWIESZ?",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "spot",
+    "pose": "sit",
+    "grey": true
+   }
+  },
+  {
+   "say": "Że nie było czasu? Że się bałeś? Że było wygodnie?",
+   "title": [
+    [
+     "ŻE SIĘ",
+     "w"
+    ],
+    [
+     "BAŁEŚ?",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "cards",
+    "items": [
+     "nie było czasu",
+     "bałem się",
+     "było wygodnie"
+    ],
+    "cross": true
+   }
+  },
+  {
+   "say": "Dziecko nie zrozumie wymówek. Zrozumie tylko, że czegoś nie ma.",
+   "title": [
+    [
+     "ONO NIE",
+     "w"
+    ],
+    [
+     "ZROZUMIE.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "heart",
+    "broken": true
+   }
+  },
+  {
+   "say": "Nikt, kurwa, nie przyjdzie i nie da ci lepszego życia.",
+   "title": [
+    [
+     "NIKT NIE",
+     "w"
+    ],
+    [
+     "PRZYJDZIE.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "walk",
+    "grey": true,
+    "speed": 120
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Ani szef. Ani państwo. Ani rodzice.",
+   "title": [
+    [
+     "ANI SZEF.",
+     "w"
+    ],
+    [
+     "ANI PAŃSTWO.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "cards",
+    "items": [
+     "szef",
+     "państwo",
+     "rodzice"
+    ],
+    "cross": true,
+    "sit": false
+   }
+  },
+  {
+   "say": "Masz tylko siebie. I to wystarczy.",
+   "title": [
+    [
+     "MASZ TYLKO",
+     "w"
+    ],
+    [
+     "SIEBIE.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "spot",
+    "purple": true
+   }
+  },
+  {
+   "say": "Sweter za trzydzieści złotych. Na Vinted sto osiemdziesiąt.",
+   "title": [
+    [
+     "JEDEN",
+     "w"
+    ],
+    [
+     "SWETER",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "flip",
+    "item": "jumper",
+    "buy": 30,
+    "sell": 180,
+    "profit": true,
+    "profitLabel": "zysku"
+   }
+  },
+  {
+   "say": "Dwa dziennie. Dziewięć tysięcy w miesiąc.",
+   "title": [
+    [
+     "JEDEN",
+     "w"
+    ],
+    [
+     "MIESIĄC.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "calendar",
+    "label": "dzień",
+    "from": 1,
+    "to": 30
+   },
+   "number": {
+    "value": 9000,
+    "from": 0,
+    "suffix": " zł",
+    "y": 1440,
+    "size": 150
+   },
+   "footnote": true
+  },
+  {
+   "say": "Zrób to, żeby nigdy nie musiało pytać.",
+   "title": [
+    [
+     "ŻEBY NIGDY",
+     "w"
+    ],
+    [
+     "NIE MUSIAŁO PYTAĆ.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "emoji",
+    "text": "🤍",
+    "y": 1330
+   },
+   "final": true,
+   "fx": "hit"
+  }
+ ]
+}

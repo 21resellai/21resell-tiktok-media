@@ -1,0 +1,255 @@
+{
+ "lang": "pl",
+ "music": false,
+ "tail": 1.0,
+ "title": "Dzień za dniem",
+ "footnote": "* PRZYKŁAD: 100 ZŁ ZYSKU × 365 DNI",
+ "progress": {
+  "pos": "bottom",
+  "chapters": [
+   {
+    "e": "🔁",
+    "t": "PĘTLA",
+    "from": 0
+   },
+   {
+    "e": "⌛",
+    "t": "ROK",
+    "from": 3
+   },
+   {
+    "e": "🚪",
+    "t": "WYJŚCIE",
+    "from": 8
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "say": "Budzisz się. Telefon. Scroll.",
+   "title": [
+    [
+     "BUDZISZ SIĘ.",
+     "w"
+    ],
+    [
+     "SCROLL.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "feed",
+    "count": 0
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Praca, której nienawidzisz. Telefon. Sen.",
+   "title": [
+    [
+     "PRACA. TELEFON.",
+     "w"
+    ],
+    [
+     "SEN.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "spot",
+    "pose": "sit",
+    "grey": true
+   }
+  },
+  {
+   "say": "I od nowa. Dzień za dniem.",
+   "title": [
+    [
+     "DZIEŃ",
+     "w"
+    ],
+    [
+     "ZA DNIEM.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "week",
+    "labels": [
+     "pn",
+     "wt",
+     "śr",
+     "cz",
+     "pt",
+     "sb",
+     "nd"
+    ]
+   }
+  },
+  {
+   "say": "Trzysta sześćdziesiąt pięć razy w roku.",
+   "title": [
+    [
+     "365",
+     "w"
+    ],
+    [
+     "RAZY.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "dots",
+    "n": 365,
+    "unit": "dni",
+    "gap": 34,
+    "r": 10
+   }
+  },
+  {
+   "say": "Za rok obudzisz się w tym samym miejscu. Tylko starszy.",
+   "title": [
+    [
+     "TO SAMO MIEJSCE.",
+     "w"
+    ],
+    [
+     "TYLKO STARSZY.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "clock",
+    "spin": 1.4
+   }
+  },
+  {
+   "say": "Ludzie, z którymi zaczynałeś, są już daleko.",
+   "title": [
+    [
+     "ONI SĄ",
+     "w"
+    ],
+    [
+     "JUŻ DALEKO.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "crowd",
+    "n": 10,
+    "money": true,
+    "amounts": [
+     150,
+     220,
+     180,
+     300,
+     260
+    ],
+    "highlight": 7,
+    "meCol": "grey",
+    "spotlight": false
+   }
+  },
+  {
+   "say": "A ty dalej czekasz na lepszy moment.",
+   "title": [
+    [
+     "CZEKASZ NA",
+     "w"
+    ],
+    [
+     "LEPSZY MOMENT.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "spot",
+    "grey": true
+   }
+  },
+  {
+   "say": "Kurwa, on nigdy nie przyjdzie.",
+   "title": [
+    [
+     "K*RWA,",
+     "r"
+    ],
+    [
+     "ON NIE PRZYJDZIE.",
+     "w"
+    ]
+   ],
+   "visual": {
+    "type": "hourglass"
+   },
+   "fx": "hit"
+  },
+  {
+   "say": "Przerwij to. Jedna bluza dziennie. Kupiona za trzydzieści, sprzedana za sto trzydzieści.",
+   "title": [
+    [
+     "PRZERWIJ",
+     "w"
+    ],
+    [
+     "PĘTLĘ.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "flip",
+    "item": "jumper",
+    "buy": 30,
+    "sell": 130,
+    "profit": true,
+    "profitLabel": "zysku"
+   }
+  },
+  {
+   "say": "Za rok? Ponad trzydzieści sześć tysięcy na plusie.",
+   "title": [
+    [
+     "ZA",
+     "w"
+    ],
+    [
+     "ROK?",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "calendar",
+    "label": "dzień",
+    "from": 1,
+    "to": 365
+   },
+   "number": {
+    "value": 36500,
+    "from": 0,
+    "suffix": " zł",
+    "y": 1420,
+    "size": 140
+   },
+   "footnote": true
+  },
+  {
+   "say": "Ten sam dzień. Inna decyzja.",
+   "title": [
+    [
+     "TEN SAM DZIEŃ.",
+     "w"
+    ],
+    [
+     "INNA DECYZJA.",
+     "p"
+    ]
+   ],
+   "visual": {
+    "type": "step"
+   },
+   "final": true,
+   "fx": "hit"
+  }
+ ]
+}
