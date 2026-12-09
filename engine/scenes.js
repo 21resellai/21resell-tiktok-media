@@ -146,13 +146,15 @@ function sceneFn(i) {
     if (sc.fx === 'shake') shake(lt, 0, .4, 14);
     const v = sc.visual || {}; const hasVis = v.type && v.type !== 'none';
     if (sc.pill) mpill(sc.pill, CX, 330, eOC(P(lt, 0, .25)), 30, true);
+    const _lift = (fn) => { const pp = SC.progress && (SC.progress.pos || 'top'); const k = pp === 'bottom' ? .84 : pp === 'split' ? .9 : 1;
+      if (k === 1 || v.type === 'spot') return fn(); ctx.save(); ctx.translate(CX, 600); ctx.scale(k, k); ctx.translate(-CX, -600); fn(); ctx.restore(); };
     if (sc.final) {
-      if (hasVis && VIS[v.type]) VIS[v.type](lt, d, v);
+      if (hasVis && VIS[v.type]) _lift(() => VIS[v.type](lt, d, v));
       drawTitle(lt, sc.title, v.type === 'stairs' || v.type === 'step' ? 560 : 760, { maxSize: 120, minSize: 60, maxLines: 3 });
     } else {
-      if (hasVis && VIS[v.type]) VIS[v.type](lt, d, v);
+      if (hasVis && VIS[v.type]) _lift(() => VIS[v.type](lt, d, v));
       const yb = drawTitle(lt, sc.title, 470);
-      if (sc.number) drawNumber(lt, d, sc.number, hasVis ? (sc.number.y || 1400) : 1080);
+      if (sc.number) _lift(() => drawNumber(lt, d, sc.number, hasVis ? (sc.number.y || 1400) : 1080));
     }
     if (sc.footnote) footnote2(typeof sc.footnote === 'string' ? sc.footnote : (SC.footnote || ''), eOC(P(lt, .5, .9)));
   };
@@ -230,7 +232,7 @@ SCENE_FN = (t) => {
 };
 window.EVENTS = { whoosh: [], boom: [] };
 // overlay after the camera sway so the bar/chapters stay rock steady
-if (PG) { const _sway = swayFrame; swayFrame = function (t) { _sway(t); ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; drawProgress(t); ctx.restore(); }; }
+if (PG) { const _fin = finish; finish = function (t, frame, fe) { _fin(t, frame, fe); ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over'; drawProgress(t); ctx.restore(); }; }
 
 // ---------- light (white, clean) theme: draw the dark look, then invert lightness keeping hues ----------
 if (SC.bg === 'light') {
