@@ -101,7 +101,6 @@
    "visual": {
     "type": "dots",
     "n": 365,
-    "unit": "dni",
     "gap": 34,
     "r": 10
    }
